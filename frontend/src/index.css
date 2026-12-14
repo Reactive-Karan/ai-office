@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #12121a;
+  --surface2: #1a1a26;
+  --border: #2a2a40;
+  --text: #e8e8f0;
+  --muted: #6060a0;
+  --accent-blue: #4488ff;
+  --accent-purple: #9944ff;
+  --accent-green: #44ff88;
+  --accent-amber: #ffaa44;
+  --accent-red: #ff4466;
+  --glow-blue: rgba(68, 136, 255, 0.3);
+  --glow-purple: rgba(153, 68, 255, 0.3);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root { height: 100vh; display: flex; flex-direction: column; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
